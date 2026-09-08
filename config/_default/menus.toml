@@ -30,6 +30,11 @@
   weight = 40
 
 [[main]]
+  name = "Curiosities"
+  url = "#curiosities"
+  weight = 45
+
+[[main]]
   name = "Contact"
   url = "#contact"
   weight = 60
