@@ -31,8 +31,8 @@ changes in government enforcement."
 
 
 publication_types: ["3"]
-publication: "*Job Market Paper*"
-publication_short: "*JMP*"
+publication: "*Working paper (Job Market Paper, 2020; not peer-reviewed)*"
+publication_short: "*Working paper (JMP)*"
 
 url_pdf: 'files/DraftPaper.pdf'
 
