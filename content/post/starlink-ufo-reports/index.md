@@ -41,7 +41,7 @@ For the next few nights anyone under the right part of the orbit could see a lin
 NUFORC, which has collected UFO reports from the public since 1974, has 127 reports of this kind for May 2019, against about 13 in an ordinary month.
 
 Chase Cockrell, Linda Murphy and Mark Rodeghier have already answered one version of the question.
-In a [2022 paper](https://doi.org/10.31275/20222681) on UFO reporting during the pandemic, they read the reports, took out the ones they thought were Starlink, and the increase in UFO reports between 2019 and 2020 disappeared.
+In a [2023 paper](https://doi.org/10.31275/20222681) on UFO reporting during the pandemic, they read the reports, took out the ones they thought were Starlink, and the increase in UFO reports between 2019 and 2020 disappeared.
 
 What interested me was that one can do the exercise in the other direction.
 The orbits are public.
@@ -283,4 +283,4 @@ The better people get at identifying a flying object, the less likely I am to fi
 
 **Statistics.** Poisson regressions of daily counts with day-of-week, month and year effects. Placebos use random dates, time shifts of the visibility series, rotated orbital planes and visibility maps from other nights.
 
-**Sources read.** Cockrell, Murphy and Rodeghier (2022), [“Social Factors and UFO Reports”](https://doi.org/10.31275/20222681), *Journal of Scientific Exploration* 36(4), 641–656. Mallama and Respler (2023), [“Roll Angle Adjustment Dims Starlink Satellites”](https://arxiv.org/abs/2303.01431), preprint. Tyson et al. (2020), [“Mitigation of LEO Satellite Brightness and Trail Effects on the Rubin Observatory LSST”](https://doi.org/10.3847/1538-3881/abba3e), *The Astronomical Journal* 160, 226. NUFORC, [website update of 15 May 2020](https://nuforc.org/2020posts/).
+**Sources read.** Cockrell, Murphy and Rodeghier (2023), [“Social Factors and UFO Reports”](https://doi.org/10.31275/20222681), *Journal of Scientific Exploration* 36(4), 641–656. Mallama and Respler (2023), [“Roll Angle Adjustment Dims Starlink Satellites”](https://arxiv.org/abs/2303.01431), preprint. Tyson et al. (2020), [“Mitigation of LEO Satellite Brightness and Trail Effects on the Rubin Observatory LSST”](https://doi.org/10.3847/1538-3881/abba3e), *The Astronomical Journal* 160, 226. NUFORC, [website update of 15 May 2020](https://nuforc.org/2020posts/).
